@@ -12,6 +12,10 @@ The `*_prep.py` files are my personal preparatory material for the exam. I creat
 - **Test and assessment-support scripts:** `test_AMF0.py`, `test_AMF2_prep.py`, and `test_AMF3_prep.py`.
 - **Example data:** `sample_stock_prices.csv` and `stock_data_prep_1.csv` through `stock_data_prep_3.csv` provide small stock-price datasets with different column layouts.
 
+## Exam result
+
+I received a mark of **70** for this exam.
+
 ## Notes
 
 These are individual coursework scripts rather than a packaged application. Some scripts expect particular CSV filenames or column names, so check the source before running them. External dependencies used across the scripts include NumPy, Matplotlib, numpydoc, and pycodestyle; not every script requires all of them. No dependency manifest is included.
