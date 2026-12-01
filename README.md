@@ -16,6 +16,8 @@ The `*_prep.py` files are my personal preparatory material for the exam. I creat
 
 These are individual coursework scripts rather than a packaged application. Some scripts expect particular CSV filenames or column names, so check the source before running them. External dependencies used across the scripts include NumPy, Matplotlib, numpydoc, and pycodestyle; not every script requires all of them. No dependency manifest is included.
 
+`test_AMF0.py` currently has a syntax error (an unterminated string literal at line 1205). I believe it was for a mock exam; it was not graded and should be reviewed later.
+
 ## Acknowledgements
 
 Dr Henry Chiu supervised my Mathematical Finance thesis on portfolio allocation strategies.
