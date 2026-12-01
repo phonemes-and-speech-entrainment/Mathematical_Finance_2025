@@ -1,13 +1,15 @@
 # Mathematical Finance 2025
 
-This repository contains coursework and supporting code from my **Advanced Mathematical Finance** course at the **University of Birmingham**, led by **Prof David Leppinen** and **Dr Robert Leek**.
+This repository contains my exam code for the **Advanced Mathematical Finance** course at the **University of Birmingham**, led by **Prof David Leppinen** and **Dr Robert Leek**. This is my exam work, not course teaching material.
+
+The `*_prep.py` files are my personal preparatory material for the exam. I created my baseline files without using ChatGPT or any other external help.
 
 ## What is included
 
-- **Black-Scholes exercises:** `amf0.py` calculates a call-option value, while `AMF1.py` works with option theta.
-- **Stock-price analysis:** `AMF2.py`, `corrected_amf2.py`, and `AMF2_prep.py` contain CSV-reading and log-return/quantile-quantile plot exercises.
-- **Asset modelling:** `AMF3.py`, `corrected_amf3.py`, and `AMF3_prep.py` define asset classes and explore simulating price paths with a Variance Gamma model.
-- **Course test scripts:** `test_AMF0.py`, `test_AMF2_prep.py`, and `test_AMF3_prep.py` contain test and assessment-support code for the exercises.
+- **Core exam code:** `amf0.py`, `AMF1.py`, `AMF2.py`, and `AMF3.py` cover Black-Scholes call valuation, option theta, stock-price analysis, and asset price-path simulation using a Variance Gamma model.
+- **Corrected versions:** `corrected_amf2.py` and `corrected_amf3.py`.
+- **Personal exam preparation:** `AMF2_prep.py` and `AMF3_prep.py`.
+- **Test and assessment-support scripts:** `test_AMF0.py`, `test_AMF2_prep.py`, and `test_AMF3_prep.py`.
 - **Example data:** `sample_stock_prices.csv` and `stock_data_prep_1.csv` through `stock_data_prep_3.csv` provide small stock-price datasets with different column layouts.
 
 ## Notes
